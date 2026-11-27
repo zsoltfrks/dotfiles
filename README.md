@@ -1,4 +1,4 @@
-# Dotfiles
+# ~/.dotfiles
 
 This repository contains my personal configuration files managed with [chezmoi](https://www.chezmoi.io) on Windows 11 and macOS 26.
 
