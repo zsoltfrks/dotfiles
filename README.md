@@ -12,7 +12,7 @@ This repository contains my personal configuration files managed with [chezmoi](
 
 On Windows, install [chezmoi](https://www.chezmoi.io) and [Git](https://git-scm.com/) with winget:
 
-```powershell
+```bash
 winget install twpayne.chezmoi Git.Git
 chezmoi init --apply zsoltfrks/dotfiles
 ```
